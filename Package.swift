@@ -31,7 +31,7 @@ let package = Package(
     // docs/spm-binary-distribution.md "Dependency-list alignment".
     dependencies: [
         .package(url: "https://github.com/forcedotcom/SalesforceMobileInterfaces-iOS.git", from: "1.0.0"),
-        .package(url: "https://github.com/Salesforce-Async-Messaging/SMIClientCore-iOS.swift.git", .upToNextMinor(from: "1.13.0")),
+        .package(url: "https://github.com/Salesforce-Async-Messaging/SMIClientCore-iOS.swift.git", .upToNextMinor(from: "1.13.4")),
     ],
     targets: [
         .binaryTarget(
@@ -40,8 +40,8 @@ let package = Package(
             // For a hosted release, replace with:
             //   url: "https://<host>/AgentforceService-<version>.xcframework.zip",
             //   checksum: "<output of swift package compute-checksum>"
-            url: "https://github.com/forcedotcom/AgentforceMobileService-iOS/releases/download/264.1.0/AgentforceMobileService-264-1-0-spm.xcframework.zip",
-            checksum: "8acbfeda76261b77fee0393c5ac5a2dd97494c63dbdc81a6cf5fa8447e12af7b"
+            url: "https://github.com/forcedotcom/AgentforceMobileService-iOS/releases/download/264.2.0/AgentforceMobileService-264-2-0-spm.xcframework.zip",
+            checksum: "77440886f73ae7a81077ac48577c98a11635a45876de77502c44be6669efab2a"
         ),
         .target(
             name: "AgentforceServiceTarget",
